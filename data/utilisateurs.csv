@@ -1,0 +1,101 @@
+id,nom,ville
+1,Reda Tazi,Béni Mellal
+2,Mohamed Fassi,Fès
+3,Youssef Berrada,Casablanca
+4,Mehdi Naciri,Marrakech
+5,Imane Alaoui,Meknès
+6,Omar Idrissi,Tanger
+7,Khadija Lahlou,Marrakech
+8,Salma Chraibi,Agadir
+9,Mehdi Fassi,Béni Mellal
+10,Mohamed Berrada,Agadir
+11,Zineb Tazi,Rabat
+12,Nadia Naciri,Fès
+13,Mohamed Idrissi,Rabat
+14,Hajar Bennani,Marrakech
+15,Yassine Fassi,Oujda
+16,Youssef Fassi,Oujda
+17,Youssef Lahlou,Fès
+18,Mohamed Tazi,Meknès
+19,Khadija Chraibi,Béni Mellal
+20,Khadija Naciri,Meknès
+21,Anas Naciri,Béni Mellal
+22,Hajar Amrani,Tanger
+23,Aya Lahlou,Marrakech
+24,Karim Tazi,Rabat
+25,Khadija Alaoui,Oujda
+26,Reda Berrada,Agadir
+27,Aya Bennani,Casablanca
+28,Yassine Lahlou,Khouribga
+29,Khadija Berrada,Casablanca
+30,Meryem Amrani,Rabat
+31,Hajar Alaoui,Rabat
+32,Imane Bennani,Béni Mellal
+33,Youssef Bennani,Meknès
+34,Ayoub Alaoui,Casablanca
+35,Mehdi Chraibi,Béni Mellal
+36,Hamza Lahlou,Béni Mellal
+37,Reda Fassi,Meknès
+38,Salma Naciri,Agadir
+39,Mehdi Bennani,Oujda
+40,Hamza Berrada,Fès
+41,Aya Alaoui,Oujda
+42,Mehdi Idrissi,Khouribga
+43,Sara Lahlou,Casablanca
+44,Mohamed Amrani,Oujda
+45,Sara Bennani,Fès
+46,Hamza Fassi,Tanger
+47,Omar Lahlou,Casablanca
+48,Fatima Bennani,Fès
+49,Meryem Lahlou,Béni Mellal
+50,Nadia Lahlou,Rabat
+51,Salma Bennani,Agadir
+52,Sara Berrada,Khouribga
+53,Mohamed Alaoui,Fès
+54,Karim Bennani,Oujda
+55,Imane Chraibi,Rabat
+56,Sara Idrissi,Oujda
+57,Ayoub Naciri,Casablanca
+58,Fatima Lahlou,Fès
+59,Hajar Idrissi,Oujda
+60,Khadija Fassi,Meknès
+61,Imane Amrani,Marrakech
+62,Karim Lahlou,Rabat
+63,Mehdi Alaoui,Tanger
+64,Mohamed Chraibi,Rabat
+65,Hajar Lahlou,Oujda
+66,Aya Naciri,Oujda
+67,Meryem Berrada,Khouribga
+68,Sara Tazi,Meknès
+69,Ayoub Bennani,Tanger
+70,Sara Amrani,Agadir
+71,Sara Alaoui,Khouribga
+72,Khadija Tazi,Casablanca
+73,Omar Fassi,Tanger
+74,Hamza Naciri,Fès
+75,Meryem Naciri,Marrakech
+76,Reda Amrani,Khouribga
+77,Hamza Idrissi,Marrakech
+78,Youssef Naciri,Meknès
+79,Imane Lahlou,Casablanca
+80,Hamza Bennani,Casablanca
+81,Mohamed Bennani,Agadir
+82,Anas Lahlou,Casablanca
+83,Nadia Idrissi,Oujda
+84,Karim Naciri,Rabat
+85,Nadia Fassi,Rabat
+86,Reda Naciri,Agadir
+87,Ayoub Fassi,Oujda
+88,Salma Amrani,Rabat
+89,Anas Alaoui,Fès
+90,Zineb Fassi,Oujda
+91,Nadia Amrani,Meknès
+92,Aya Fassi,Béni Mellal
+93,Anas Amrani,Marrakech
+94,Nadia Bennani,Oujda
+95,Sara Fassi,Marrakech
+96,Sara Naciri,Fès
+97,Mehdi Tazi,Béni Mellal
+98,Mohamed Naciri,Tanger
+99,Youssef Amrani,Agadir
+100,Zineb Amrani,Oujda
