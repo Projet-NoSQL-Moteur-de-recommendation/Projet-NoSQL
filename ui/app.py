@@ -30,15 +30,17 @@ def appel(methode, chemin, **kw):
 
 @st.cache_data(ttl=60)
 def charger_listes():
-    return (requests.get(f"{API}/utilisateurs", params={"limit": 500}, timeout=10).json(),
-            requests.get(f"{API}/produits", params={"limit": 500}, timeout=10).json())
+    reponses = [requests.get(f"{API}/{route}", params={"limit": 500}, timeout=10) for route in ("utilisateurs", "produits")]
+    for r in reponses:
+        r.raise_for_status()   # 503 si Neo4j est arrêté : on s'arrête proprement
+    return reponses[0].json(), reponses[1].json()
 
 
 st.title("Moteur de recommandation de produits (Neo4j)")
 try:
     utilisateurs, produits = charger_listes()
 except requests.RequestException:
-    st.error("API injoignable : lancez d'abord `uvicorn api.main:app --reload`.")
+    st.error("API ou base Neo4j indisponible : démarrez Neo4j, puis lancez `uvicorn api.main:app --reload`.")
     st.stop()
 
 u_label = {f"{u['id']} – {u['nom']} ({u['ville']})": u["id"] for u in utilisateurs}
