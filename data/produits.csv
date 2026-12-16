@@ -1,201 +1,201 @@
 id,nom,prix,marque,categorie
-1,Smartphone Rif,856.53,Rif,Électronique
-2,Smartphone Nova,332.47,Nova,Électronique
-3,Écouteurs Atlas,1728.68,Atlas,Électronique
-4,Écouteurs Oasis,1827.05,Oasis,Électronique
-5,Chargeur Atlas,2167.35,Atlas,Électronique
-6,Chargeur Nova,317.79,Nova,Électronique
-7,Tablette Nova,2599.96,Nova,Électronique
-8,Tablette Atlas,351.94,Atlas,Électronique
-9,Enceinte Orion,2056.59,Orion,Électronique
-10,Enceinte Sahara,760.57,Sahara,Électronique
-11,Montre connectée Zenith,1792.2,Zenith,Électronique
-12,Montre connectée Oasis,842.54,Oasis,Électronique
-13,Casque Rif,692.67,Rif,Électronique
-14,Casque Argan,426.25,Argan,Électronique
-15,Powerbank Argan,1357.2,Argan,Électronique
-16,Powerbank Medina,1481.02,Medina,Électronique
-17,Télévision Sirocco,2069.09,Sirocco,Électronique
-18,Télévision Atlas,2954.87,Atlas,Électronique
-19,Caméra Nova,1297.47,Nova,Électronique
-20,Caméra Atlas,1117.01,Atlas,Électronique
-21,Ordinateur portable Nova,1788.98,Nova,Informatique
-22,Ordinateur portable Orion,4863.67,Orion,Informatique
-23,Clavier Zenith,1716.71,Zenith,Informatique
-24,Clavier Argan,4206.64,Argan,Informatique
-25,Souris Nova,7287.56,Nova,Informatique
-26,Souris Rif,7715.22,Rif,Informatique
-27,Écran Nova,5897.13,Nova,Informatique
-28,Écran Atlas,4902.04,Atlas,Informatique
-29,Disque dur Atlas,8343.19,Atlas,Informatique
-30,Disque dur Nova,7650.37,Nova,Informatique
-31,Clé USB Zenith,4411.92,Zenith,Informatique
-32,Clé USB Argan,1986.63,Argan,Informatique
-33,Imprimante Argan,1548.56,Argan,Informatique
-34,Imprimante Atlas,99.23,Atlas,Informatique
-35,Webcam Argan,8344.54,Argan,Informatique
-36,Webcam Sahara,7083.35,Sahara,Informatique
-37,Routeur Sahara,6293.6,Sahara,Informatique
-38,Routeur Argan,6596.11,Argan,Informatique
-39,Carte mémoire Atlantis,6488.2,Atlantis,Informatique
-40,Carte mémoire Kasbah,1460.79,Kasbah,Informatique
-41,Lampe Sahara,1454.32,Sahara,Maison
-42,Lampe Orion,885.6,Orion,Maison
-43,Tapis Atlantis,1132.04,Atlantis,Maison
-44,Tapis Atlas,123.46,Atlas,Maison
-45,Coussin Oasis,774.16,Oasis,Maison
-46,Coussin Rif,1284.97,Rif,Maison
-47,Rideau Zenith,1442.74,Zenith,Maison
-48,Rideau Atlas,156.96,Atlas,Maison
-49,Miroir Zenith,908.75,Zenith,Maison
-50,Miroir Nova,1025.81,Nova,Maison
-51,Étagère Orion,215.03,Orion,Maison
-52,Étagère Argan,1339.82,Argan,Maison
-53,Horloge Orion,908.0,Orion,Maison
-54,Horloge Oasis,944.3,Oasis,Maison
-55,Cadre Argan,892.16,Argan,Maison
-56,Cadre Kasbah,803.26,Kasbah,Maison
-57,Vase Sahara,1017.8,Sahara,Maison
-58,Vase Orion,498.71,Orion,Maison
-59,Plaid Sahara,231.08,Sahara,Maison
-60,Plaid Argan,982.43,Argan,Maison
-61,Mixeur Rif,1116.95,Rif,Cuisine
-62,Mixeur Medina,1124.81,Medina,Cuisine
-63,Bouilloire Atlas,756.76,Atlas,Cuisine
-64,Bouilloire Rif,688.7,Rif,Cuisine
-65,Poêle Nova,659.03,Nova,Cuisine
-66,Poêle Sirocco,621.89,Sirocco,Cuisine
-67,Casserole Zenith,1060.61,Zenith,Cuisine
-68,Casserole Medina,1058.75,Medina,Cuisine
-69,Couteau Medina,214.56,Medina,Cuisine
-70,Couteau Sahara,1005.48,Sahara,Cuisine
-71,Théière Sirocco,745.66,Sirocco,Cuisine
-72,Théière Sahara,1185.06,Sahara,Cuisine
-73,Cafetière Kasbah,39.15,Kasbah,Cuisine
-74,Cafetière Atlantis,986.01,Atlantis,Cuisine
-75,Robot Sahara,151.2,Sahara,Cuisine
-76,Robot Kasbah,1057.41,Kasbah,Cuisine
-77,Planche Sahara,1070.96,Sahara,Cuisine
-78,Planche Nova,898.63,Nova,Cuisine
-79,Set d'assiettes Zenith,359.65,Zenith,Cuisine
-80,Set d'assiettes Sahara,276.44,Sahara,Cuisine
-81,Ballon Medina,1046.87,Medina,Sport
-82,Ballon Orion,1286.72,Orion,Sport
-83,Tapis de yoga Atlantis,414.13,Atlantis,Sport
-84,Tapis de yoga Rif,1366.83,Rif,Sport
-85,Haltères Atlas,969.71,Atlas,Sport
-86,Haltères Nova,1252.55,Nova,Sport
-87,Corde à sauter Atlas,533.66,Atlas,Sport
-88,Corde à sauter Sirocco,239.69,Sirocco,Sport
-89,Gourde Sahara,1124.78,Sahara,Sport
-90,Gourde Zenith,849.94,Zenith,Sport
-91,Sac de sport Argan,64.02,Argan,Sport
-92,Sac de sport Atlantis,159.1,Atlantis,Sport
-93,Chaussures de course Sirocco,841.11,Sirocco,Sport
-94,Chaussures de course Zenith,1260.16,Zenith,Sport
-95,Montre sport Oasis,264.74,Oasis,Sport
-96,Montre sport Atlantis,234.8,Atlantis,Sport
-97,Raquette Sahara,1353.52,Sahara,Sport
-98,Raquette Medina,1204.38,Medina,Sport
-99,Vélo d'appartement Atlas,354.61,Atlas,Sport
-100,Vélo d'appartement Medina,411.82,Medina,Sport
-101,T-shirt Nova,949.33,Nova,Mode
-102,T-shirt Medina,1067.91,Medina,Mode
-103,Jean Argan,914.4,Argan,Mode
-104,Jean Oasis,1115.37,Oasis,Mode
-105,Veste Orion,1172.87,Orion,Mode
-106,Veste Zenith,984.28,Zenith,Mode
-107,Robe Argan,264.47,Argan,Mode
-108,Robe Atlas,1113.92,Atlas,Mode
-109,Sneakers Argan,1045.03,Argan,Mode
-110,Sneakers Kasbah,984.25,Kasbah,Mode
-111,Sac à main Sahara,957.61,Sahara,Mode
-112,Sac à main Zenith,183.23,Zenith,Mode
-113,Ceinture Atlas,313.57,Atlas,Mode
-114,Ceinture Rif,990.91,Rif,Mode
-115,Écharpe Rif,407.92,Rif,Mode
-116,Écharpe Medina,966.69,Medina,Mode
-117,Montre Orion,86.98,Orion,Mode
-118,Montre Sirocco,280.17,Sirocco,Mode
-119,Lunettes Medina,1045.36,Medina,Mode
-120,Lunettes Sahara,1162.25,Sahara,Mode
-121,Parfum Sahara,456.21,Sahara,Beauté
-122,Parfum Medina,291.78,Medina,Beauté
-123,Crème visage Atlantis,658.68,Atlantis,Beauté
-124,Crème visage Medina,98.43,Medina,Beauté
-125,Shampoing Sahara,414.8,Sahara,Beauté
-126,Shampoing Zenith,688.81,Zenith,Beauté
-127,Rouge à lèvres Atlas,425.67,Atlas,Beauté
-128,Rouge à lèvres Nova,255.07,Nova,Beauté
-129,Fond de teint Medina,432.22,Medina,Beauté
-130,Fond de teint Argan,367.77,Argan,Beauté
-131,Huile d'argan Argan,149.25,Argan,Beauté
-132,Huile d'argan Oasis,50.18,Oasis,Beauté
-133,Savon Argan,373.55,Argan,Beauté
-134,Savon Atlas,568.43,Atlas,Beauté
-135,Masque Kasbah,153.98,Kasbah,Beauté
-136,Masque Sirocco,313.28,Sirocco,Beauté
-137,Sérum Kasbah,443.75,Kasbah,Beauté
-138,Sérum Medina,471.1,Medina,Beauté
-139,Vernis Nova,364.84,Nova,Beauté
-140,Vernis Sahara,473.49,Sahara,Beauté
-141,Puzzle Medina,635.06,Medina,Jouets
-142,Puzzle Argan,510.11,Argan,Jouets
-143,Poupée Orion,606.81,Orion,Jouets
-144,Poupée Argan,356.75,Argan,Jouets
-145,Voiture télécommandée Sirocco,563.58,Sirocco,Jouets
-146,Voiture télécommandée Zenith,288.33,Zenith,Jouets
-147,Jeu de société Atlantis,290.89,Atlantis,Jouets
-148,Jeu de société Atlas,208.91,Atlas,Jouets
-149,Lego Oasis,597.87,Oasis,Jouets
-150,Lego Sirocco,431.86,Sirocco,Jouets
-151,Peluche Rif,211.99,Rif,Jouets
-152,Peluche Kasbah,439.04,Kasbah,Jouets
-153,Robot jouet Sirocco,601.49,Sirocco,Jouets
-154,Robot jouet Zenith,273.31,Zenith,Jouets
-155,Tableau magnétique Kasbah,566.85,Kasbah,Jouets
-156,Tableau magnétique Sirocco,106.71,Sirocco,Jouets
-157,Jeu de cartes Orion,296.62,Orion,Jouets
-158,Jeu de cartes Kasbah,730.74,Kasbah,Jouets
-159,Trottinette Zenith,65.44,Zenith,Jouets
-160,Trottinette Atlas,885.94,Atlas,Jouets
-161,Roman Oasis,190.34,Oasis,Librairie
-162,Roman Nova,356.16,Nova,Librairie
-163,Dictionnaire Oasis,291.56,Oasis,Librairie
-164,Dictionnaire Orion,162.83,Orion,Librairie
-165,Cahier Argan,71.81,Argan,Librairie
-166,Cahier Orion,279.73,Orion,Librairie
-167,Stylo Nova,99.25,Nova,Librairie
-168,Stylo Argan,324.58,Argan,Librairie
-169,Agenda Sirocco,193.85,Sirocco,Librairie
-170,Agenda Atlantis,229.6,Atlantis,Librairie
-171,Livre de cuisine Nova,66.34,Nova,Librairie
-172,Livre de cuisine Rif,193.89,Rif,Librairie
-173,Bande dessinée Atlantis,244.25,Atlantis,Librairie
-174,Bande dessinée Sirocco,380.77,Sirocco,Librairie
-175,Manuel scolaire Rif,328.78,Rif,Librairie
-176,Manuel scolaire Oasis,358.43,Oasis,Librairie
-177,Carnet Argan,186.68,Argan,Librairie
-178,Carnet Atlantis,76.28,Atlantis,Librairie
-179,Calculatrice Rif,114.79,Rif,Librairie
-180,Calculatrice Sirocco,110.19,Sirocco,Librairie
-181,Arrosoir Kasbah,1155.75,Kasbah,Jardin
-182,Arrosoir Sahara,796.31,Sahara,Jardin
-183,Tondeuse Kasbah,433.66,Kasbah,Jardin
-184,Tondeuse Orion,143.9,Orion,Jardin
-185,Pot de fleurs Sahara,429.42,Sahara,Jardin
-186,Pot de fleurs Orion,499.97,Orion,Jardin
-187,Sécateur Atlantis,233.41,Atlantis,Jardin
-188,Sécateur Nova,369.95,Nova,Jardin
-189,Graines Sirocco,1068.44,Sirocco,Jardin
-190,Graines Zenith,124.42,Zenith,Jardin
-191,Gants Argan,827.64,Argan,Jardin
-192,Gants Medina,641.19,Medina,Jardin
-193,Brouette Orion,602.53,Orion,Jardin
-194,Brouette Argan,1161.6,Argan,Jardin
-195,Tuyau Sirocco,1289.4,Sirocco,Jardin
-196,Tuyau Atlas,1155.42,Atlas,Jardin
-197,Parasol Argan,38.67,Argan,Jardin
-198,Parasol Rif,547.09,Rif,Jardin
-199,Lanterne Argan,821.18,Argan,Jardin
-200,Lanterne Sirocco,1109.91,Sirocco,Jardin
+1,Smartphone Technova,3133.66,Technova,Électronique
+2,Smartphone Nexa,1699.4,Nexa,Électronique
+3,Écouteurs Nexa,1420.49,Nexa,Électronique
+4,Écouteurs Pixelo,1504.03,Pixelo,Électronique
+5,Chargeur USB Nexa,300.67,Nexa,Électronique
+6,Chargeur USB Sonique,80.02,Sonique,Électronique
+7,Tablette tactile Nexa,7087.63,Nexa,Électronique
+8,Tablette tactile Sonique,1960.57,Sonique,Électronique
+9,Haut-parleur Bluetooth Voltix,2056.59,Voltix,Électronique
+10,Haut-parleur Bluetooth Zentek,760.57,Zentek,Électronique
+11,Montre connectée Voltix,2431.98,Voltix,Électronique
+12,Montre connectée Pixelo,1199.09,Pixelo,Électronique
+13,Casque audio Technova,787.87,Technova,Électronique
+14,Casque audio Sonique,474.72,Sonique,Électronique
+15,Powerbank Technova,408.03,Technova,Électronique
+16,Powerbank Zentek,437.58,Zentek,Électronique
+17,Télévision Sonique,8733.65,Sonique,Électronique
+18,Télévision Nexa,11841.65,Nexa,Électronique
+19,Caméra de surveillance Nexa,1155.9,Nexa,Électronique
+20,Caméra de surveillance Sonique,1013.43,Sonique,Électronique
+21,Ordinateur portable Compuline,6682.26,Compuline,Informatique
+22,Ordinateur portable Datatek,11508.0,Datatek,Informatique
+23,Clavier Datatek,285.51,Datatek,Informatique
+24,Clavier Byteo,598.14,Byteo,Informatique
+25,Souris sans fil Compuline,654.1,Compuline,Informatique
+26,Souris sans fil Byteo,690.53,Byteo,Informatique
+27,Écran Compuline,4260.72,Compuline,Informatique
+28,Écran Techsys,3702.94,Techsys,Informatique
+29,Disque dur Compuline,2345.37,Compuline,Informatique
+30,Disque dur Techsys,2182.26,Techsys,Informatique
+31,Clé USB Datatek,219.97,Datatek,Informatique
+32,Clé USB Byteo,124.81,Byteo,Informatique
+33,Imprimante Byteo,1159.77,Byteo,Informatique
+34,Imprimante Compuline,607.33,Compuline,Informatique
+35,Webcam Byteo,1122.84,Byteo,Informatique
+36,Webcam Logix,974.39,Logix,Informatique
+37,Routeur Wi-Fi Logix,1314.55,Logix,Informatique
+38,Routeur Wi-Fi Byteo,1368.81,Byteo,Informatique
+39,Carte mémoire Cybex,119.66,Cybex,Informatique
+40,Carte mémoire Byteo,183.52,Byteo,Informatique
+41,Lampe Domus,904.03,Domus,Maison
+42,Lampe Decorix,148.27,Decorix,Maison
+43,Tapis Habitis,585.81,Habitis,Maison
+44,Tapis Domus,3017.69,Domus,Maison
+45,Coussin Decorix,54.79,Decorix,Maison
+46,Coussin Casalia,172.04,Casalia,Maison
+47,Rideau Casalia,754.54,Casalia,Maison
+48,Rideau Domus,842.73,Domus,Maison
+49,Miroir Casalia,431.73,Casalia,Maison
+50,Miroir Maisonia,2242.18,Maisonia,Maison
+51,Étagère Casalia,1567.39,Casalia,Maison
+52,Étagère Decorix,1624.58,Decorix,Maison
+53,Horloge Maisonia,600.01,Maisonia,Maison
+54,Horloge Decorix,371.06,Decorix,Maison
+55,Cadre Habitis,277.8,Habitis,Maison
+56,Cadre Casalia,146.25,Casalia,Maison
+57,Vase Habitis,139.47,Habitis,Maison
+58,Vase Maisonia,530.58,Maisonia,Maison
+59,Plaid Maisonia,563.09,Maisonia,Maison
+60,Plaid Habitis,566.58,Habitis,Maison
+61,Mixeur Cuisinova,988.56,Cuisinova,Cuisine
+62,Mixeur Saveurio,910.04,Saveurio,Cuisine
+63,Bouilloire Cuisinova,422.58,Cuisinova,Cuisine
+64,Bouilloire Ménagia,403.53,Ménagia,Cuisine
+65,Poêle Gastrelle,535.67,Gastrelle,Cuisine
+66,Poêle Ustensia,534.81,Ustensia,Cuisine
+67,Casserole Ustensia,209.35,Ustensia,Cuisine
+68,Casserole Ménagia,763.67,Ménagia,Cuisine
+69,Couteau Ménagia,317.49,Ménagia,Cuisine
+70,Couteau Ustensia,494.0,Ustensia,Cuisine
+71,Théière Ménagia,64.22,Ménagia,Cuisine
+72,Théière Chefora,501.24,Chefora,Cuisine
+73,Cafetière Ustensia,2356.49,Ustensia,Cuisine
+74,Cafetière Cuisinova,465.58,Cuisinova,Cuisine
+75,Robot de cuisine Cuisinova,2701.49,Cuisinova,Cuisine
+76,Robot de cuisine Ménagia,881.89,Ménagia,Cuisine
+77,Planche à découper Ustensia,86.87,Ustensia,Cuisine
+78,Planche à découper Chefora,122.58,Chefora,Cuisine
+79,Set d'assiettes Ménagia,504.33,Ménagia,Cuisine
+80,Set d'assiettes Ustensia,300.9,Ustensia,Cuisine
+81,Ballon de football Sportiva,275.66,Sportiva,Sport
+82,Ballon de football Velocia,341.98,Velocia,Sport
+83,Tapis de yoga Sportiva,220.09,Sportiva,Sport
+84,Tapis de yoga Velocia,134.94,Velocia,Sport
+85,Haltères Athlon,915.35,Athlon,Sport
+86,Haltères Kinetix,706.85,Kinetix,Sport
+87,Corde à sauter Fitora,31.64,Fitora,Sport
+88,Corde à sauter Actifa,42.79,Actifa,Sport
+89,Gourde Velocia,181.85,Velocia,Sport
+90,Gourde Kinetix,256.99,Kinetix,Sport
+91,Sac de sport Actifa,203.67,Actifa,Sport
+92,Sac de sport Velocia,189.21,Velocia,Sport
+93,Chaussures de course Athlon,1643.42,Athlon,Sport
+94,Chaussures de course Velocia,1483.99,Velocia,Sport
+95,Montre de sport Sportiva,788.21,Sportiva,Sport
+96,Montre de sport Athlon,898.68,Athlon,Sport
+97,Raquette de tennis Sportiva,1593.22,Sportiva,Sport
+98,Raquette de tennis Athlon,1785.65,Athlon,Sport
+99,Vélo d'appartement Fitora,4872.65,Fitora,Sport
+100,Vélo d'appartement Actifa,5665.94,Actifa,Sport
+101,T-shirt Stylia,391.67,Stylia,Mode
+102,T-shirt Chicora,333.77,Chicora,Mode
+103,Jean Elegancia,266.58,Elegancia,Mode
+104,Jean Modalia,750.92,Modalia,Mode
+105,Veste Elegancia,716.91,Elegancia,Mode
+106,Veste Stylia,1627.91,Stylia,Mode
+107,Robe Modalia,1327.43,Modalia,Mode
+108,Robe Elegancia,1309.1,Elegancia,Mode
+109,Sneakers Stylia,1515.71,Stylia,Mode
+110,Sneakers Chicora,963.47,Chicora,Mode
+111,Sac à main Vestora,673.87,Vestora,Mode
+112,Sac à main Stylia,1701.08,Stylia,Mode
+113,Ceinture Elegancia,182.59,Elegancia,Mode
+114,Ceinture Vestora,90.55,Vestora,Mode
+115,Écharpe Vestora,274.52,Vestora,Mode
+116,Écharpe Chicora,189.89,Chicora,Mode
+117,Montre Trendo,2829.86,Trendo,Mode
+118,Montre Vestora,522.96,Vestora,Mode
+119,Lunettes de soleil Vestora,912.83,Vestora,Mode
+120,Lunettes de soleil Stylia,1476.97,Stylia,Mode
+121,Parfum Belvia,955.37,Belvia,Beauté
+122,Parfum Naturis,616.68,Naturis,Beauté
+123,Crème visage Aurelle,326.73,Aurelle,Beauté
+124,Crème visage Dermia,285.03,Dermia,Beauté
+125,Shampoing Dermia,62.31,Dermia,Beauté
+126,Shampoing Floréa,37.55,Floréa,Beauté
+127,Rouge à lèvres Dermia,175.18,Dermia,Beauté
+128,Rouge à lèvres Belvia,249.69,Belvia,Beauté
+129,Fond de teint Naturis,232.97,Naturis,Beauté
+130,Fond de teint Lumina,109.39,Lumina,Beauté
+131,Huile d'argan Naturis,205.79,Naturis,Beauté
+132,Huile d'argan Aurelle,215.85,Aurelle,Beauté
+133,Savon Belvia,68.25,Belvia,Beauté
+134,Savon Aurelle,85.02,Aurelle,Beauté
+135,Masque visage Aurelle,183.39,Aurelle,Beauté
+136,Masque visage Dermia,151.97,Dermia,Beauté
+137,Sérum visage Lumina,498.96,Lumina,Beauté
+138,Sérum visage Dermia,327.49,Dermia,Beauté
+139,Vernis à ongles Naturis,81.55,Naturis,Beauté
+140,Vernis à ongles Lumina,50.09,Lumina,Beauté
+141,Puzzle Toymo,96.85,Toymo,Jouets
+142,Puzzle Jouetix,76.24,Jouetix,Jouets
+143,Poupée Toymo,348.07,Toymo,Jouets
+144,Poupée Ludora,264.59,Ludora,Jouets
+145,Voiture télécommandée Kidora,457.82,Kidora,Jouets
+146,Voiture télécommandée Ludika,655.61,Ludika,Jouets
+147,Jeu de société Ludora,356.72,Ludora,Jouets
+148,Jeu de société Ludika,199.19,Ludika,Jouets
+149,Jeu de construction Ludora,602.5,Ludora,Jouets
+150,Jeu de construction Toymo,1254.87,Toymo,Jouets
+151,Peluche Ludika,120.87,Ludika,Jouets
+152,Peluche Playora,111.69,Playora,Jouets
+153,Robot jouet Jouetix,407.08,Jouetix,Jouets
+154,Robot jouet Ludora,648.89,Ludora,Jouets
+155,Tableau magnétique Jouetix,200.91,Jouetix,Jouets
+156,Tableau magnétique Kidora,274.12,Kidora,Jouets
+157,Jeu de cartes Ludika,57.02,Ludika,Jouets
+158,Jeu de cartes Kidora,35.74,Kidora,Jouets
+159,Trottinette Ludora,1365.82,Ludora,Jouets
+160,Trottinette Jouetix,1325.55,Jouetix,Jouets
+161,Roman Libris,75.01,Libris,Librairie
+162,Roman Papyra,168.66,Papyra,Librairie
+163,Dictionnaire Lectura,228.66,Lectura,Librairie
+164,Dictionnaire Encrea,258.37,Encrea,Librairie
+165,Cahier Libris,16.67,Libris,Librairie
+166,Cahier Papyra,33.23,Papyra,Librairie
+167,Stylo Encrea,49.66,Encrea,Librairie
+168,Stylo Lectura,76.25,Lectura,Librairie
+169,Agenda Papyra,168.55,Papyra,Librairie
+170,Agenda Encrea,181.64,Encrea,Librairie
+171,Livre de cuisine Papyra,178.1,Papyra,Librairie
+172,Livre de cuisine Encrea,115.01,Encrea,Librairie
+173,Bande dessinée Papyra,81.47,Papyra,Librairie
+174,Bande dessinée Lectura,79.56,Lectura,Librairie
+175,Manuel scolaire Lectura,243.8,Lectura,Librairie
+176,Manuel scolaire Plumia,185.11,Plumia,Librairie
+177,Carnet Lectura,43.83,Lectura,Librairie
+178,Carnet Scriptor,23.14,Scriptor,Librairie
+179,Calculatrice Plumia,179.55,Plumia,Librairie
+180,Calculatrice Scriptor,200.67,Scriptor,Librairie
+181,Arrosoir Sylvia,53.52,Sylvia,Jardin
+182,Arrosoir Jardinova,69.31,Jardinova,Jardin
+183,Tondeuse à gazon Terrano,4473.38,Terrano,Jardin
+184,Tondeuse à gazon Verdalia,1133.99,Verdalia,Jardin
+185,Pot de fleurs Agrilux,171.93,Agrilux,Jardin
+186,Pot de fleurs Florima,136.42,Florima,Jardin
+187,Sécateur Verdalia,141.26,Verdalia,Jardin
+188,Sécateur Agrilux,240.15,Agrilux,Jardin
+189,Sachet de graines Terrano,87.11,Terrano,Jardin
+190,Sachet de graines Jardinova,78.9,Jardinova,Jardin
+191,Gants de jardinage Agrilux,20.77,Agrilux,Jardin
+192,Gants de jardinage Terrano,65.73,Terrano,Jardin
+193,Brouette Agrilux,761.31,Agrilux,Jardin
+194,Brouette Terrano,947.9,Terrano,Jardin
+195,Tuyau d'arrosage Sylvia,274.82,Sylvia,Jardin
+196,Tuyau d'arrosage Verdalia,180.09,Verdalia,Jardin
+197,Parasol Agrilux,899.94,Agrilux,Jardin
+198,Parasol Jardinova,1403.97,Jardinova,Jardin
+199,Lanterne Agrilux,426.63,Agrilux,Jardin
+200,Lanterne Verdalia,462.99,Verdalia,Jardin
