@@ -1,5 +1,3 @@
-"""Tests automatiques de l'API. La base est remplacée par une fausse fonction (monkeypatch),
-donc ces tests s'exécutent SANS Neo4j : pytest -q"""
 from fastapi.testclient import TestClient
 
 import api.main as main

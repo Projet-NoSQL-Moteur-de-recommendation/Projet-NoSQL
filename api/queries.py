@@ -1,4 +1,4 @@
-"""Toutes les requêtes Cypher du projet, regroupées au même endroit."""
+"""Les requêtes Cypher du projet"""
 
 EXISTE_UTILISATEUR = "MATCH (u:Utilisateur {id: $uid}) RETURN u.id AS id"
 EXISTE_PRODUIT = "MATCH (p:Produit {id: $pid}) RETURN p.id AS id"

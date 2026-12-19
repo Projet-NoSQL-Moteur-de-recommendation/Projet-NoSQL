@@ -1,4 +1,3 @@
-"""Interface Streamlit. Lancer (API déjà démarrée) : streamlit run ui/app.py"""
 import os
 
 import pandas as pd
@@ -28,6 +27,17 @@ def appel(methode, chemin, **kw):
     return None
 
 
+def afficher_tableau(data):
+    """Affiche un tableau avec tous les nombres alignés à gauche."""
+    df = pd.DataFrame(data)
+    for col in df.select_dtypes(include="number").columns:
+        if pd.api.types.is_float_dtype(df[col]):
+            df[col] = df[col].map(lambda x: f"{x:.2f}")   # 0.1 -> 0.10
+        else:
+            df[col] = df[col].astype(str)
+    st.dataframe(df, width="stretch", hide_index=True)
+
+
 @st.cache_data(ttl=60)
 def charger_listes():
     reponses = [requests.get(f"{API}/{route}", params={"limit": 500}, timeout=10) for route in ("utilisateurs", "produits")]
@@ -54,18 +64,18 @@ with t1:
     data = appel("GET", f"/recommandations/{uid}", params={"limit": limite})
     if data is not None:
         if data:
-            st.dataframe(pd.DataFrame(data), width="stretch", hide_index=True)
+            afficher_tableau(data)
         else:
             st.info("Aucune recommandation.")
 
     with st.expander("Historique d'achats de l'utilisateur"):
         achats = appel("GET", f"/utilisateurs/{uid}/achats")
         if achats:
-            st.dataframe(pd.DataFrame(achats), width="stretch", hide_index=True)
+            afficher_tableau(achats)
 with t2:
     data = appel("GET", f"/utilisateurs/{uid}/similaires", params={"limit": limite})
     if data:
-        st.dataframe(pd.DataFrame(data), width="stretch", hide_index=True)
+        afficher_tableau(data)
 with t3:
     data = appel("GET", "/populaires", params={"limit": 10})
     if data:
@@ -74,7 +84,7 @@ with t4:
     pid = p_label[st.selectbox("Produit", list(p_label))]
     data = appel("GET", f"/produits/{pid}/associes", params={"limit": limite})
     if data:
-        st.dataframe(pd.DataFrame(data), width="stretch", hide_index=True)
+        afficher_tableau(data)
 with t5:
     if "msg" in st.session_state:
         st.success(st.session_state.pop("msg"))

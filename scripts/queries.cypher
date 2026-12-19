@@ -1,4 +1,3 @@
-// À copier-coller dans Neo4j Browser (un bloc à la fois).
 // Q1 Recommandation collaborative pour l'utilisateur 1
 MATCH (u:Utilisateur {id: 1})-[:A_ACHETE]->(:Produit)<-[:A_ACHETE]-(v:Utilisateur)
 WHERE v <> u

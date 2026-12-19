@@ -1,7 +1,3 @@
-"""Génère des données FICTIVES : 100 utilisateurs, 200 produits, 1 000 achats.
-Usage : python scripts/generate_data.py
-Graine fixe (seed) : on obtient toujours les mêmes données, donc une démo reproductible.
-"""
 import csv
 import random
 from datetime import date, timedelta

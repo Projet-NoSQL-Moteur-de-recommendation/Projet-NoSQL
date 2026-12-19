@@ -1,6 +1,3 @@
-"""Charge les CSV dans Neo4j. Usage : python scripts/load_data.py [--reset]
---reset : vide d'abord la base (pratique pour recommencer).
-"""
 import csv
 import os
 import sys

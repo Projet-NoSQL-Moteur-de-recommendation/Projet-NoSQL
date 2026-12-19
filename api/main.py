@@ -1,5 +1,3 @@
-"""API REST du moteur de recommandation. Lancer : uvicorn api.main:app --reload
-Documentation interactive : http://localhost:8000/docs"""
 import datetime as dt
 from typing import Optional
 
